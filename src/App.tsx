@@ -52,7 +52,7 @@ const App: React.FC = () => {
               />
             </div>
           </div>
-          <div className="lg:col-span-2">
+          <div className="lg:col-span-2 lg:h-[calc(100vh-8rem)] lg:overflow-y-auto scrollbar-custom">
             <CourseOutline courseData={courseData} />
           </div>
         </div>

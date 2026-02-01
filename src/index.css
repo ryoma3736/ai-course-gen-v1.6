@@ -1,3 +1,26 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* カスタムスクロールバー */
+.scrollbar-custom::-webkit-scrollbar {
+  width: 14px;
+}
+.scrollbar-custom::-webkit-scrollbar-track {
+  background: #1f2937; /* gray-800 */
+  border-radius: 7px;
+}
+.scrollbar-custom::-webkit-scrollbar-thumb {
+  background: #4b5563; /* gray-600 */
+  border-radius: 7px;
+  border: 3px solid #1f2937;
+}
+.scrollbar-custom::-webkit-scrollbar-thumb:hover {
+  background: #06b6d4; /* cyan-500 */
+}
+
+/* Firefox対応 */
+.scrollbar-custom {
+  scrollbar-width: auto;
+  scrollbar-color: #4b5563 #1f2937;
+}
